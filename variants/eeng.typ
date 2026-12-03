@@ -24,7 +24,7 @@
 - *Programming*: Python, JavaScript/TypeScript, REST APIs, HTML/CSS, SQL (PostgreSQL), Rust, C
 - *DevOps*: Docker, self-hosted deployment (Coolify), Prometheus, Grafana, CI/CD
 - *Tools*: Linux, Git, GitHub, Microsoft 365, Wireshark, LLM assistance (Command Code, Amp)
-- *Hardware*: Testing/troubleshooting microcontrollers (ESP32), peripherals, and computer hardware
+- *Hardware*: MCUs (ESP32, RP2040), peripherals (I#super[2]C, I#super[2]S), PCB design, 3D printing
 
 == Education
 
