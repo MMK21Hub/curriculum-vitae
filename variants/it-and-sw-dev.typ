@@ -56,7 +56,7 @@
   company: "Stardance Challenge, Hack Club",
   dates: dates-helper(start-date: "Oct 2025", end-date: "Present"),
 )
-- Managed the support team for Hack Club's flagship online events, scaling infrastructure and the team from a 12,000-participant event to 60,000 participants
+- Managed the support team for Hack Club's flagship online events, scaling infrastructure and the team from a 12,000-participant event to 80,000 participants
 - Brought Slack and Jelly (hosted team email) support statistics onto a single dashboard using Grafana, custom Prometheus scrapers and Jelly's REST API, making the full backlog visible to the team for the first time
 
 #work(

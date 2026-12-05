@@ -76,7 +76,7 @@
   company: "Stardance Challenge, Hack Club",
   dates: dates-helper(start-date: "Oct 2025", end-date: "Present"),
 )
-- Managed the support team for Hack Club's flagship online events, scaling infrastructure and the team from a 12,000-participant event to 60,000 participants
+- Managed the support team for Hack Club's flagship online events, scaling infrastructure and the team from a 12,000-participant event to 80,000 participants
 - Maintained our in-house Slack support bot, Nephthys, which became the de facto support solution for Hack Club
 - Brought Slack and Email support statistics onto a single dashboard using Grafana and custom Prometheus scrapers, making the full backlog visible to the team for the first time
 - Motivated volunteers: ran lock-in sessions, distributed stickers, and offered prizes to keep morale high
