@@ -108,7 +108,7 @@
 )
 - Created a Node.js tool that fixes capitalisation and grammar issues in _Minecraft_
 - Supported a range of _Minecraft_ versions simultaneously using a "transformer" system to declaratively modify strings
-- Published to Modrinth (#link("modrinth.com/resourcepack/capitalisation-fixes")) with 5,000 downloads
+- Published to Modrinth (#link("modrinth.com/resourcepack/capitalisation-fixes")) and ported to run on the web
 
 #project(
   name: "Core Watcher",
